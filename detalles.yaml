@@ -1,0 +1,17 @@
+project:
+  name: "Coderk Landing Page"
+  version: "1.0.0"
+  author: "Coderk"
+  description: "Landing page semántica y accesible con modo oscuro y microinteracciones."
+
+settings:
+  theme:
+    default: "light"
+    options:
+      - light
+      - dark
+
+deployment:
+  server: "Netlify"
+  build_command: "npm run build"
+  publish_dir: "dist"

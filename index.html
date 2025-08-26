@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Landing page accesible y semántica en HTML5">
+  <title>Producto/Servicio – Landing Accesible</title>
+  <meta property="og:title" content="Producto/Servicio – Landing Accesible">
+  <meta property="og:description" content="Landing page accesible y semántica en HTML5">
+  <meta property="og:type" content="website">
+
+  <!-- Estilos externos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- CABECERA -->
+  <header>
+    <div class="container" role="banner">
+      <div class="header-row">
+        <a href="#" aria-label="Inicio" class="logo">
+          <svg width="140" height="32" viewBox="0 0 140 32" aria-hidden="true" focusable="false">
+            <rect x="0" y="0" width="140" height="32" rx="8" fill="currentColor"/>
+            <text x="50%" y="55%" text-anchor="middle" fill="#fff" font-size="16" font-family="system-ui" dy=".1em">Actuar & Ventas</text>
+          </svg>
+        </a>
+
+        <nav aria-label="Navegación principal" class="main-nav">
+          <ul>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#casos">Casos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a class="btn" href="#contacto">Probar ahora</a></li>
+          </ul>
+        </nav>
+
+        <!-- Botón de tema -->
+        <button id="theme-toggle" class="btn-ghost" aria-pressed="false" aria-label="Cambiar tema (claro/oscuro)">
+          🌙
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido">
+    <!-- HERO / INTRO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">Clases de Actuación y Ventas</h1>
+        <p>Te gustaria poder hablar con tus clientes sin quedarte frio y que puedas escuchar de manera activa y ser un closer de ventas.</p>
+        <p class="hero-cta">
+          <a class="btn" href="#contacto">Comenzar gratis</a>
+          <a class="link-quiet" href="#beneficios">Ver características</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- CARACTERÍSTICAS / BENEFICIOS -->
+    <section id="beneficios" aria-labelledby="beneficios-title" class="container section">
+      <h2 id="beneficios-title">Características principales</h2>
+      <div class="features" role="list">
+        <article class="feature" role="listitem">
+          <h3>Rápido de Aprender</h3>
+          <p>Guia 1:1 y aprendizaje en minutos, sin fricción.</p>
+        </article>
+        <article class="feature" role="listitem">
+          <h3>Accesible desde cualquier lugar</h3>
+          <p>Elige tu horario y con información al instante.</p>
+        </article>
+        <article class="feature" role="listitem">
+          <h3>Documentación Actual</h3>
+          <p>E-book, testimonios reales y estructura optimizada.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIO / CASO DE ÉXITO -->
+    <section id="casos" class="testimonial section" aria-labelledby="caso-title">
+      <div class="container">
+        <h2 id="caso-title">Caso de éxito</h2>
+        <figure>
+          <blockquote cite="#">
+            “Pasamos de una idea a lanzamiento de producto en 48 horas y duplicamos nuestras ventas en una semana.”
+          </blockquote>
+          <figcaption>
+            <strong>Rogelio Vergara/strong>, Gerente de Marketing /Soluciones Tech para Pymes.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (opcional) -->
+    <section aria-labelledby="faq-title" class="container section">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Puedo personalizar el programa?</summary>
+        <p>Sí, la estructura es 100% compatible con cualquier producto y servicio.</p>
+      </details>
+      <details>
+        <summary>¿Cómo manejo el portafolio?</summary>
+        <p>Incluye documentos, formatos, guiones de ventas, inducción a videos para RRSS.</p>
+      </details>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" aria-labelledby="contacto-title" class="container section">
+      <h2 id="contacto-title">Contacto</h2>
+      <p id="contacto-ayuda">Completa el formulario y te respondemos en menos de 24 horas.</p>
+      <form action="#" method="post" aria-describedby="contacto-ayuda">
+        <div>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="asunto">Asunto</label>
+          <input id="asunto" name="asunto" type="text" required>
+        </div>
+        <div>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer role="contentinfo">
+    <div class="container foot-grid">
+      <section aria-labelledby="acerca-title">
+        <h2 id="acerca-title" class="foot-title">Acerca</h2>
+        <p>Somos un grupo de jovenes dispuestos ayudarte con una guia para que obtengas tus resultados que esperas.</p>
+      </section>
+      <nav aria-labelledby="footer-nav-title">
+        <h2 id="footer-nav-title" class="foot-title">Navegación</h2>
+        <ul>
+          <li><a href="#beneficios">Características</a></li>
+          <li><a href="#casos">Casos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <section aria-labelledby="social-title">
+        <h2 id="social-title" class="foot-title">Síguenos</h2>
+        <ul>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="container">
+      <small>© <span id="year"></span> Coderk. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Modo oscuro/claro con almacenamiento de preferencia
+    (function themeInit() {
+      const stored = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = stored || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      const btn = document.getElementById('theme-toggle');
+      const isDark = theme === 'dark';
+      btn.setAttribute('aria-pressed', String(isDark));
+      btn.textContent = isDark ? '☀️' : '🌙';
+    })();
+
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      this.setAttribute('aria-pressed', String(next === 'dark'));
+      this.textContent = next === 'dark' ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>
